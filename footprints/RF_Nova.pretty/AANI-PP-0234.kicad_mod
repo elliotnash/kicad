@@ -1,0 +1,684 @@
+(footprint "AANI-PP-0234"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Abracon AANI-PP-0234, GNSS L1/L2/L5/L6 passive stacked patch antenna, 4-pin dual feed, RHCP, 50x50x10mm. Hand solder only, 3 s max. https://abracon.com/datasheets/AANI-PP-0234.pdf")
+	(tags "GPS GNSS antenna patch dual feed L1 L2 L5 L6")
+	(property "Reference" "REF**"
+		(at 0 -26.5 0)
+		(layer "F.SilkS")
+		(uuid "492344ba-b949-4e4d-b661-08345820174e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "AANI-PP-0234"
+		(at 0 26.5 0)
+		(layer "F.Fab")
+		(uuid "e4affbee-04bb-49d9-af0c-095fa90e72fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://abracon.com/datasheets/AANI-PP-0234.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6caa17af-aa84-4a47-ba00-40fc500a056e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "GNSS L1/L2/L5/L6 passive stacked patch antenna, 4-pin dual feed, RHCP, 50x50x10mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99d50078-649e-4f4e-a4dd-e823ac0e9102")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -25.11 22)
+		(end -25.11 -22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c54c98e9-8b7e-40f7-8931-82632c769cb8")
+	)
+	(fp_line
+		(start -22 -25.11)
+		(end 22 -25.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f4f6be54-7d29-42b9-8fc0-c8b323172be7")
+	)
+	(fp_line
+		(start 22 25.11)
+		(end -22 25.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f32fa55-e845-41b0-913f-765823355c80")
+	)
+	(fp_line
+		(start 25.11 -22)
+		(end 25.11 22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bae3653c-4119-473a-891c-8f592711ec1f")
+	)
+	(fp_arc
+		(start -25.11 -22)
+		(mid -24.1991 -24.1991)
+		(end -22 -25.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "887adeb2-3949-44e3-9179-ebe19425514a")
+	)
+	(fp_arc
+		(start -22 25.11)
+		(mid -24.1991 24.1991)
+		(end -25.11 22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d247803c-8899-4051-bfea-c4cac5e6d3cd")
+	)
+	(fp_arc
+		(start 22 -25.11)
+		(mid 24.1991 -24.1991)
+		(end 25.11 -22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f4b80a1-1503-41f6-90bd-750b72faff50")
+	)
+	(fp_arc
+		(start 25.11 22)
+		(mid 24.1991 24.1991)
+		(end 22 25.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c0e55ca-7104-4cc9-b7d2-f22ecd7883dd")
+	)
+	(fp_line
+		(start -25.5 22)
+		(end -25.5 -22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fd1824ff-4219-46d6-8b37-6633ba67272b")
+	)
+	(fp_line
+		(start -22 -25.5)
+		(end 22 -25.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5dc454c9-e31f-4bd3-8aac-551833a5c855")
+	)
+	(fp_line
+		(start 22 25.5)
+		(end -22 25.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f7608ddb-4ea9-477c-8e76-6e21dd831b5d")
+	)
+	(fp_line
+		(start 25.5 -22)
+		(end 25.5 22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b2e423e3-a3e9-4ec8-bbbe-6d05f2d10bc6")
+	)
+	(fp_arc
+		(start -25.5 -22)
+		(mid -24.4749 -24.4749)
+		(end -22 -25.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e9c417d-c4f8-46d8-9ea1-46537f586487")
+	)
+	(fp_arc
+		(start -22 25.5)
+		(mid -24.4749 24.4749)
+		(end -25.5 22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf537964-d775-47da-911a-01f8d72513b2")
+	)
+	(fp_arc
+		(start 22 -25.5)
+		(mid 24.4749 -24.4749)
+		(end 25.5 -22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2eb6d7c4-0648-47df-b7ed-7e11205f95b0")
+	)
+	(fp_arc
+		(start 25.5 22)
+		(mid 24.4749 24.4749)
+		(end 22 25.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "15e39a0a-cfd8-4230-a4eb-80c1705daa65")
+	)
+	(fp_line
+		(start -25 22)
+		(end -25 -22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3a375eb5-43e1-4e83-aef1-53e29672c1d7")
+	)
+	(fp_line
+		(start -22 -25)
+		(end 22 -25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7736935b-c593-4b25-834c-4e533026c37e")
+	)
+	(fp_line
+		(start -18 15)
+		(end -18 -15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5d6f0d31-b108-406f-965f-f20eda21b959")
+	)
+	(fp_line
+		(start -15 -18)
+		(end 15 -18)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "de210c33-bb93-435d-bfd5-5e95a8542bcb")
+	)
+	(fp_line
+		(start 15 18)
+		(end -15 18)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c371de5c-7765-4000-9036-d741be69bf99")
+	)
+	(fp_line
+		(start 18 -15)
+		(end 18 15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95653f79-804c-47b2-b576-908ab2715628")
+	)
+	(fp_line
+		(start 22 25)
+		(end -22 25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00fd61b8-aae2-49fd-9e58-bb543059247c")
+	)
+	(fp_line
+		(start 25 -22)
+		(end 25 22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be4cd63e-4dd6-4eec-b377-7ddf24eb402e")
+	)
+	(fp_arc
+		(start -25 -22)
+		(mid -24.1213 -24.1213)
+		(end -22 -25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2c1deef3-1a64-4351-8e36-06f0b6306c36")
+	)
+	(fp_arc
+		(start -22 25)
+		(mid -24.1213 24.1213)
+		(end -25 22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f68c9b7-1cf7-4089-b2fc-01b0c3d225fd")
+	)
+	(fp_arc
+		(start -18 -15)
+		(mid -17.1213 -17.1213)
+		(end -15 -18)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c84fa07-79a7-431c-915e-e9718c191d1b")
+	)
+	(fp_arc
+		(start -15 18)
+		(mid -17.1213 17.1213)
+		(end -18 15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bde05fb2-31c9-40b2-a2f6-36b15739cb56")
+	)
+	(fp_arc
+		(start 15 -18)
+		(mid 17.1213 -17.1213)
+		(end 18 -15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ccf05c72-29b8-408e-a257-9492a9b2f10e")
+	)
+	(fp_arc
+		(start 18 15)
+		(mid 17.1213 17.1213)
+		(end 15 18)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "835dfe4e-3bae-4022-a522-2cbd4854bc32")
+	)
+	(fp_arc
+		(start 22 -25)
+		(mid 24.1213 -24.1213)
+		(end 25 -22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2847408a-ea4d-41c3-883c-d76af43fae25")
+	)
+	(fp_arc
+		(start 25 22)
+		(mid 24.1213 24.1213)
+		(end 22 25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d61b5064-3154-413d-bd08-ada0636c0f69")
+	)
+	(fp_text user "P2-L1 -90deg"
+		(at -8 2 0)
+		(layer "F.Fab")
+		(uuid "f4793913-6096-4078-bee2-0467149c8b6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -12 0)
+		(layer "F.Fab")
+		(uuid "40821484-34de-4b5f-b17a-ff0bf34c31e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "P1-L1 0deg"
+		(at 0 -8 0)
+		(layer "F.Fab")
+		(uuid "c9f32813-93ce-46b4-945b-528bc10f2af4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "P1-L5/L2 0deg"
+		(at 0 11 0)
+		(layer "F.Fab")
+		(uuid "8ece5209-5d15-4b5e-8ed8-0a74a0536ac4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "P2-L5/L2 -90deg"
+		(at 13 2 0)
+		(layer "F.Fab")
+		(uuid "29d95c79-e502-4c3a-9ac9-8b32da6668ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -6)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a71bce28-f528-4e3a-8cbc-63ed377fe673")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.4 1.4)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 2.2 2.2)
+			)
+		)
+	)
+	(pad "2" thru_hole circle
+		(at -6 0)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d7f90916-4b19-4aa0-986c-1750920a2a06")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.4 1.4)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 2.2 2.2)
+			)
+		)
+	)
+	(pad "3" thru_hole circle
+		(at 0 9)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d3addcce-70c7-464b-ab58-f834d78f8def")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.4 1.4)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 2.2 2.2)
+			)
+		)
+	)
+	(pad "4" thru_hole circle
+		(at 9 0)
+		(size 1.4 1.4)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1c7ff765-5567-432b-8551-57b75673ca2a")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 1.4 1.4)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 2.2 2.2)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "In1.Cu" "In2.Cu")
+		(uuid "762834b3-c920-46f7-a288-bbe8e63ad508")
+		(name "AANI-PP-0234 pin 2 clearance, 3 mm")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -4.5 0) (xy -4.5228 0.2605) (xy -4.5905 0.513) (xy -4.701 0.75) (xy -4.8509 0.9642) (xy -5.0358 1.1491)
+				(xy -5.25 1.299) (xy -5.487 1.4095) (xy -5.7395 1.4772) (xy -6 1.5) (xy -6.2605 1.4772) (xy -6.513 1.4095)
+				(xy -6.75 1.299) (xy -6.9642 1.1491) (xy -7.1491 0.9642) (xy -7.299 0.75) (xy -7.4095 0.513) (xy -7.4772 0.2605)
+				(xy -7.5 0) (xy -7.4772 -0.2605) (xy -7.4095 -0.513) (xy -7.299 -0.75) (xy -7.1491 -0.9642) (xy -6.9642 -1.1491)
+				(xy -6.75 -1.299) (xy -6.513 -1.4095) (xy -6.2605 -1.4772) (xy -6 -1.5) (xy -5.7395 -1.4772) (xy -5.487 -1.4095)
+				(xy -5.25 -1.299) (xy -5.0358 -1.1491) (xy -4.8509 -0.9642) (xy -4.701 -0.75) (xy -4.5905 -0.513)
+				(xy -4.5228 -0.2605)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "In1.Cu" "In2.Cu")
+		(uuid "9cd4678c-0141-424b-8684-faa03b7f75aa")
+		(name "AANI-PP-0234 pin 1 clearance, 3 mm")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 1.5 -6) (xy 1.4772 -5.7395) (xy 1.4095 -5.487) (xy 1.299 -5.25) (xy 1.1491 -5.0358) (xy 0.9642 -4.8509)
+				(xy 0.75 -4.701) (xy 0.513 -4.5905) (xy 0.2605 -4.5228) (xy 0 -4.5) (xy -0.2605 -4.5228) (xy -0.513 -4.5905)
+				(xy -0.75 -4.701) (xy -0.9642 -4.8509) (xy -1.1491 -5.0358) (xy -1.299 -5.25) (xy -1.4095 -5.487)
+				(xy -1.4772 -5.7395) (xy -1.5 -6) (xy -1.4772 -6.2605) (xy -1.4095 -6.513) (xy -1.299 -6.75) (xy -1.1491 -6.9642)
+				(xy -0.9642 -7.1491) (xy -0.75 -7.299) (xy -0.513 -7.4095) (xy -0.2605 -7.4772) (xy 0 -7.5) (xy 0.2605 -7.4772)
+				(xy 0.513 -7.4095) (xy 0.75 -7.299) (xy 0.9642 -7.1491) (xy 1.1491 -6.9642) (xy 1.299 -6.75) (xy 1.4095 -6.513)
+				(xy 1.4772 -6.2605)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "In1.Cu" "In2.Cu")
+		(uuid "2394d434-1cdd-40a4-b58c-94c85763c924")
+		(name "AANI-PP-0234 pin 3 clearance, 3 mm")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 1.5 9) (xy 1.4772 9.2605) (xy 1.4095 9.513) (xy 1.299 9.75) (xy 1.1491 9.9642) (xy 0.9642 10.1491)
+				(xy 0.75 10.299) (xy 0.513 10.4095) (xy 0.2605 10.4772) (xy 0 10.5) (xy -0.2605 10.4772) (xy -0.513 10.4095)
+				(xy -0.75 10.299) (xy -0.9642 10.1491) (xy -1.1491 9.9642) (xy -1.299 9.75) (xy -1.4095 9.513) (xy -1.4772 9.2605)
+				(xy -1.5 9) (xy -1.4772 8.7395) (xy -1.4095 8.487) (xy -1.299 8.25) (xy -1.1491 8.0358) (xy -0.9642 7.8509)
+				(xy -0.75 7.701) (xy -0.513 7.5905) (xy -0.2605 7.5228) (xy 0 7.5) (xy 0.2605 7.5228) (xy 0.513 7.5905)
+				(xy 0.75 7.701) (xy 0.9642 7.8509) (xy 1.1491 8.0358) (xy 1.299 8.25) (xy 1.4095 8.487) (xy 1.4772 8.7395)
+			)
+		)
+	)
+	(zone
+		(layers "F.Cu" "In1.Cu" "In2.Cu")
+		(uuid "03096886-0f34-4242-925e-f1fef46d3826")
+		(name "AANI-PP-0234 pin 4 clearance, 3 mm")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 10.5 0) (xy 10.4772 0.2605) (xy 10.4095 0.513) (xy 10.299 0.75) (xy 10.1491 0.9642) (xy 9.9642 1.1491)
+				(xy 9.75 1.299) (xy 9.513 1.4095) (xy 9.2605 1.4772) (xy 9 1.5) (xy 8.7395 1.4772) (xy 8.487 1.4095)
+				(xy 8.25 1.299) (xy 8.0358 1.1491) (xy 7.8509 0.9642) (xy 7.701 0.75) (xy 7.5905 0.513) (xy 7.5228 0.2605)
+				(xy 7.5 0) (xy 7.5228 -0.2605) (xy 7.5905 -0.513) (xy 7.701 -0.75) (xy 7.8509 -0.9642) (xy 8.0358 -1.1491)
+				(xy 8.25 -1.299) (xy 8.487 -1.4095) (xy 8.7395 -1.4772) (xy 9 -1.5) (xy 9.2605 -1.4772) (xy 9.513 -1.4095)
+				(xy 9.75 -1.299) (xy 9.9642 -1.1491) (xy 10.1491 -0.9642) (xy 10.299 -0.75) (xy 10.4095 -0.513)
+				(xy 10.4772 -0.2605)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/RF_Nova/AANI-PP-0234.step"
+		(offset
+			(xyz 0 0 0.12)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
