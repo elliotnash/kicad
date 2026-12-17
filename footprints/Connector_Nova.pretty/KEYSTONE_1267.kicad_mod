@@ -1,0 +1,214 @@
+(footprint "KEYSTONE_1267"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Keystone 1267 0.110 in PC quick-fit tab, 0.020 in brass. From SnapEDA, checked against Keystone drawing 1267 rev D. Hole is 1.4 mm, not the 1.17 mm press fit of the catalog.")
+	(property "Reference" "REF**"
+		(at 0.635 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "72d11d34-f9bd-457e-b57a-aa6a7ded3e3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KEYSTONE_1267"
+		(at 5.715 1.905 0)
+		(layer "F.Fab")
+		(uuid "57b2037a-765e-42e3-b887-c6a6d39d07d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1267_Keystone.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cda745c3-1355-4404-b841-b7cbe1cf0acf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5affc9a8-e15a-409b-888c-47aaaeb1661c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.98 -0.25)
+		(end -1.91 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8167931f-b377-4f48-9ff6-83a1fe819042")
+	)
+	(fp_line
+		(start -1.98 0.25)
+		(end -1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a87fcc3-c720-43ce-ba4d-c0cae8974f5f")
+	)
+	(fp_line
+		(start -1.91 0.25)
+		(end -1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "994b082f-2df9-4121-a31c-ecc552dc0c73")
+	)
+	(fp_line
+		(start 1.91 -0.25)
+		(end 1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a915c92-4e72-41fb-90a1-f4de0a201f92")
+	)
+	(fp_line
+		(start 1.98 -0.25)
+		(end 1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e130680-1717-42a5-a526-b7d1cfe12f95")
+	)
+	(fp_line
+		(start 1.98 0.25)
+		(end 1.91 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4ae9ac94-07c1-457b-a6b7-d59f2619d2d2")
+	)
+	(fp_line
+		(start -2.23 -1.1275)
+		(end 2.23 -1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c35067c2-37f4-44c4-8595-4c47c8542a5a")
+	)
+	(fp_line
+		(start -2.23 1.1275)
+		(end -2.23 -1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f387c27e-7b19-4e7d-981d-3dd58d707b32")
+	)
+	(fp_line
+		(start 2.23 -1.1275)
+		(end 2.23 1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7067fbcb-59a7-4046-916a-3f2e076520f8")
+	)
+	(fp_line
+		(start 2.23 1.1275)
+		(end -2.23 1.1275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ebaccc9c-c6d5-4ca8-8af5-39b235eafce6")
+	)
+	(fp_line
+		(start -1.98 -0.25)
+		(end 1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc765821-54f7-4822-8eaa-e539d2600ab9")
+	)
+	(fp_line
+		(start -1.98 0.25)
+		(end -1.98 -0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7da1258b-801c-49c8-a98e-9ea1d6281d58")
+	)
+	(fp_line
+		(start 1.98 -0.25)
+		(end 1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "60f4d688-ef15-4efa-a348-fd0277f545b6")
+	)
+	(fp_line
+		(start 1.98 0.25)
+		(end -1.98 0.25)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "66f8181c-b811-4c85-9dfc-1c3f38741ecb")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "c628e24c-1ce1-4e87-b50d-52a11d4f6b62")
+	)
+	(embedded_fonts no)
+	(model "../../3dmodels/Connector_Nova.3dshapes/1267.step"
+		(offset
+			(xyz 0 0.25 -2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
